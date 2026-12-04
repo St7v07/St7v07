@@ -15,10 +15,10 @@ Desarrollador enfocado en la creación de aplicaciones web, diseño de bases de 
 ---
 
 ### 💻 Proyectos Destacados
-* **[Hoja de Vida y Portafolio Web](https://st7v07.github.io):** Página web personal desplegada en GitHub Pages con mi perfil profesional, habilidades técnicas y proyectos.
+* **[Hoja de Vida y Portafolio Web](https://github.com/St7v07):** Página web personal desplegada en GitHub Pages con mi perfil profesional, habilidades técnicas y proyectos.
 * **[Base De Datos v2](https://github.com/St7v07/Base-De-Datos-v2):** Aplicación web desarrollada con Python, Flask y SQLAlchemy para gestionar catálogos musicales, reproducción de audio y listas de reproducción.
 * **[Calculadora Avanzada v2](https://github.com/St7v07/Calculadora-Avanzada-v2):** Interfaz web en HTML, CSS y JavaScript que resuelve y visualiza 20 retos algorítmicos y de lógica matemática.
-* **Sistema Web de Recepción de Solicitudes Técnicas:** Formulario web desplegado para gestionar solicitudes de mantenimiento, reparación eléctrica y repuestos.
+* **[Sistema Web de Recepción de Solicitudes Técnicas](https://github.com/St7v07/Mi-Primer-Formulario):** Formulario web desplegado para gestionar solicitudes de mantenimiento, reparación eléctrica y repuestos.
 
 ---
 
@@ -29,7 +29,7 @@ Desarrollador enfocado en la creación de aplicaciones web, diseño de bases de 
 ---
 
 ### 📫 Contacto
-* **Portafolio / Hoja de Vida Web:** [st7v07.github.io](https://st7v07.github.io)
+* **Portafolio / Hoja de Vida Web:** [st7v07.github.io](https://github.com/St7v07))
 * **GitHub:** [github.com/St7v07](https://github.com/St7v07)
 * **Correo:** [ortizmartinezjhonestiven1@gmail.com](mailto:ortizmartinezjhonestiven1@gmail.com)
 
