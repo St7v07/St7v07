@@ -29,7 +29,7 @@ Desarrollador enfocado en la creación de aplicaciones web, diseño de bases de 
 ---
 
 ### 📫 Contacto
-* **Portafolio / Hoja de Vida Web:** [st7v07.github.io](https://github.com/St7v07))
+* **Portafolio / Hoja de Vida Web:** [st7v07.github.io](https://github.com/St7v07)
 * **GitHub:** [github.com/St7v07](https://github.com/St7v07)
 * **Correo:** [ortizmartinezjhonestiven1@gmail.com](mailto:ortizmartinezjhonestiven1@gmail.com)
 
