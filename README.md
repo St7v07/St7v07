@@ -20,6 +20,15 @@ Desarrollador enfocado en la creación de aplicaciones web, diseño de bases de 
 * **[Calculadora Avanzada v2](https://github.com/St7v07/Calculadora-Avanzada-v2):** Interfaz web en HTML, CSS y JavaScript que resuelve y visualiza 20 retos algorítmicos y de lógica matemática.
 * **[Sistema Web de Recepción de Solicitudes Técnicas](https://github.com/St7v07/Mi-Primer-Formulario):** Formulario web desplegado para gestionar solicitudes de mantenimiento, reparación eléctrica y repuestos.
 
+## 🔥 GitHub Streak Stats
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=St7v07&theme=dark&hide_border=true&border_radius=10&ring=2ECC71&fire=2ECC71&currStreakLabel=2ECC71"
+    alt="GitHub Streak Stats"
+  />
+</p>
+
 ---
 
 ### 🎓 Formación
